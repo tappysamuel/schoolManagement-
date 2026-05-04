@@ -1,0 +1,2 @@
+# schoolManagement-
+School Management System
